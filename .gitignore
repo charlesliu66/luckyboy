@@ -1,0 +1,7 @@
+.godot/
+Godot_v*/
+*.import
+export/
+exports/
+*.tmp
+*.translation
